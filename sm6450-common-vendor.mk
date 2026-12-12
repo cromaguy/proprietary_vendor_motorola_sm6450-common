@@ -729,7 +729,6 @@ PRODUCT_PACKAGES += \
     lib-imsvt \
     lib-imsvtextutils \
     lib-imsvtutils \
-    libSurfaceUtil_jni \
     libdiag_system \
     libdiagatbparser_system \
     libdpmctmgr \
@@ -926,7 +925,6 @@ PRODUCT_PACKAGES += \
     qccsyshal_aidl-service
 
 PRODUCT_PACKAGES += \
-    system_ext_priv-app_ims_lib_arm64_libSurfaceUtil_jni_so \
     system_ext_priv-app_ims_lib_arm64_libimsmedia_jni_so \
     vendor_bin_expat \
     vendor_lib64_libEGL_adreno_so \
